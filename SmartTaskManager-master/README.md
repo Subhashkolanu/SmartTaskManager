@@ -112,14 +112,6 @@ Developed as a Java Micro Project to demonstrate practical implementation of:
 - Java File Handling
 - Basic task management operations
 
-## Original Project Attribution
-
-This project is based on the original Smart Task Manager implementation by **Het Patel**.
-
-Original Repository: https://github.com/hsp1806/SmartTaskManager
-
-The original author is acknowledged for the foundational implementation. Modifications and additional contributions should be documented separately.
-
 ---
 
 **Smart Task Manager — Organize Tasks. Manage Time. Stay Productive.**
